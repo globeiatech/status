@@ -8,8 +8,6 @@ assignees:
 sites:
   - name: Website
     url: https://www.globeia.com
-  - name: Document Verification
-    url: https://www.globeia.com/verify-document
   - name: Customer Portal
     url: https://app.globeia.com
   # Real URL kept in the PORTAL_BACKEND_URL Actions secret so the backend address is not public
@@ -22,7 +20,7 @@ status-website:
   favicon: https://www.globeia.com/icon-192.png
   name: Globeia Status
   introTitle: "**Globeia** system status"
-  introMessage: Live availability of Globeia's website, document verification and customer portal, checked every 5 minutes. Incidents and scheduled maintenance are posted here. Questions? [Contact us](https://www.globeia.com/contact-us).
+  introMessage: Live availability of Globeia's website and customer portal, checked every 5 minutes. Incidents and scheduled maintenance are posted here. Questions? [Contact us](https://www.globeia.com/contact-us).
   navbar:
     - title: Status
       href: /
