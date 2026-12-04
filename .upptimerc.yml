@@ -11,7 +11,7 @@ sites:
   - name: Document Verification
     url: https://www.globeia.com/verify-document
   - name: Customer Portal
-    url: https://portal.globeia.app
+    url: https://app.globeia.com
   # Real URL kept in the PORTAL_BACKEND_URL Actions secret so the backend address is not public
   - name: Customer Portal API
     url: $PORTAL_BACKEND_URL
