@@ -1,31 +1,36 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+owner: globeiatech
+repo: status
+
+# GitHub usernames to assign (and email) when a site goes down: incident owner (add backup Pankaj when known)
+assignees:
+  - globeiatech
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Website
+    url: https://www.globeia.com
+  - name: Document Verification
+    url: https://www.globeia.com/verify-document
+  - name: Customer Portal
+    url: https://portal.globeia.app
+  # Real URL kept in the PORTAL_BACKEND_URL Actions secret so the backend address is not public
+  - name: Customer Portal API
+    url: $PORTAL_BACKEND_URL
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.globeia.com
+  logoUrl: https://www.globeia.com/icon-192.png
+  favicon: https://www.globeia.com/icon-192.png
+  name: Globeia Status
+  introTitle: "**Globeia** system status"
+  introMessage: Live availability of Globeia's website, document verification and customer portal, checked every 5 minutes. Incidents and scheduled maintenance are posted here. Questions? [Contact us](https://www.globeia.com/contact-us).
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+    - title: Globeia.com
+      href: https://www.globeia.com
+    - title: Contact
+      href: https://www.globeia.com/contact-us
+    - title: Stripe status (payments)
+      href: https://status.stripe.com
+    - title: SendGrid status (email)
+      href: https://status.sendgrid.com
